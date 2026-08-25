@@ -79,3 +79,13 @@ Undergraduate Computer Science major at the **University of Peradeniya**. I engi
 
 ---
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sandun200102&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=21,14,24&height=100&section=footer" width="100%"/>
+</div>
+
