@@ -58,7 +58,7 @@ Undergraduate Computer Science major at the **University of Peradeniya**. I engi
       <h3 align="center">EV Charging Finder</h3>
       <p>Cross-platform mobile app featuring live OpenStreetMap navigation and real-time charging point discovery.</p>
       <p><b>Stack:</b> Flutter, Dart, REST APIs</p>
-      <a href="https://drive.google.com/file/d/1LxdL3J2llaDHex10TRGG6JGaFThTtclW/view?usp=drive_link"><b>📱 Demo APK</b></a>
+      <a href="https://drive.google.com/file/d/1LxdL3J2IIaDHex10TRGG6JGaFThTtclW/view?usp=sharing"><b>📱 Demo APK</b></a>
     </td>
   </tr>
   <tr>
