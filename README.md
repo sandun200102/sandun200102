@@ -21,11 +21,11 @@
 
 ### ⚡ About Me
 
-Undergraduate Computer Science major at the **University of Peradeniya**[cite: 1]. I engineer end-to-end digital solutions—ranging from modern web applications and mobile apps to IoT hardware pipelines and spatial data analytics[cite: 1].
+Undergraduate Computer Science major at the **University of Peradeniya**. I engineer end-to-end digital solutions ranging from modern web applications and mobile apps to IoT hardware pipelines and spatial data analytics.
 
-* 🎓 **Education:** BSc (Hons) in Applied Sciences | University of Peradeniya[cite: 1]
-* 🏛️ **Leadership:** President, Applied Sciences Society (2026–Present)[cite: 1]
-* 📍 **Location:** Kandy, Sri Lanka[cite: 1]
+* 🎓 **Education:** BSc (Hons) in Applied Sciences | University of Peradeniya
+* 🏛️ **Leadership:** President, Applied Sciences Society (2026–Present)
+* 📍 **Location:** Kandy, Sri Lanka
 
 ---
 
