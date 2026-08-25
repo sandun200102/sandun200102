@@ -79,13 +79,3 @@ Undergraduate Computer Science major at the **University of Peradeniya**[cite: 1
 
 ---
 
-### 📈 Activity & Metrics
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=sandun200102&show_icons=true&theme=tokyonight&hide_border=true&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&bg_color=1a1b26" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandun200102&layout=compact&theme=tokyonight&hide_border=true&title_color=7aa2f7&text_color=c0caf5&bg_color=1a1b26" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=21,14,24&height=100&section=footer" width="100%"/>
-</div>
